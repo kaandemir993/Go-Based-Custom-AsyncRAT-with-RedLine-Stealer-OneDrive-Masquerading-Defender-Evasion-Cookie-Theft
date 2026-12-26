@@ -76,7 +76,7 @@ Concatenated string blocks displaying os: unexpected result from WaitForSingleOb
 ![asyncrat_binary_ninja_mpcmdrun](images/asyncrat_binary_ninja_mpcmdrun_defender_evasion.jpeg)
 
 
-## 4. Customized AsyncRAT – Embedded RedLine Stealer Capabilities & System Reconnaissance Strings (OneDrive.exe, PID 11052)
+## 4. Customized AsyncRAT – Embedded RedLine Stealer Payload & System Reconnaissance Strings (OneDrive.exe, PID 11052)
 
 Dynamic memory string inspection of the masqueraded OneDrive.exe (PID 11052) process in Process Hacker surfaces a cluster of networking, identity, and system-profiling references aligned with the sample's embedded RedLine Stealer functionality. Alongside host and username extraction routines, the memory dump exposes TLS/SSL socket framing, URI/authentication scheme handling, and process/system timing APIs commonly used for victim fingerprinting and C2 beaconing.
 
